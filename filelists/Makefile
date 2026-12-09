@@ -165,9 +165,9 @@ sw_b1: # todo post-APHIDS MSNs
 	#$(call mk6dir2filelist,mark6-05,12,...,SMA_b1.12.filelist)
 	#$(call mk6dir2filelist,mark6-05,34,...,SMA_b1.34.filelist)
 
-sw_b4: # todo post-APHIDS MSNs
-	#$(call mk6dir2filelist,mark6-05,12,...,SMA_b4.12.filelist)
-	#$(call mk6dir2filelist,mark6-05,34,...,SMA_b4.34.filelist)
+sw_b4:
+	$(call mk6dir2filelist,mark6-02,12,EHT%0042,SMA_b4.12.filelist)
+	$(call mk6dir2filelist,mark6-02,34,EHT%0045,SMA_b4.34.filelist)
 
 ## SMT - https://eventhorizontelescope.mywikis.wiki/wiki/SMT_setup_2025
 

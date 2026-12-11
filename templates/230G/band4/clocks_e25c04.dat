@@ -1,5 +1,7 @@
 CLOCK
 # Station ID    Delay (usec)    Rate (sec/sec)
 Nn              12.0
-Mm              0.6875
 Kt				-0.0754
+Ax              +0.4074
+Mm              +0.7817
+Sw              +0.9964

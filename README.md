@@ -27,9 +27,10 @@ The South Pole (SPT) did not get scheduled and did not observe.
 # Tracks
 
 ```
-Track   Freq  HOPS  Stations
-e25c04  230G  tbd   ...
-e25a06  230G  tbd   ...
-e25f08  345G  tbd   ...
-e25e09  230G  tbd   ...
+Track  doy  Freq  HOPS  Stations
+e25j21 021  230G  tbd   Gl Lm Pv Nn, only b3
+e25c04 094  230G  3863  Aa Ax Gl Kt Ky Lm Mg Mm Nn Pv Sw
+e25a06 095  230G  3864  Aa Ax Gl Kt Ky Lm Mg Mm Nn Pv Sw
+e25f08 097  345G  3865  Aa Ax Gl Mg Mm Nn Pv [Sw]
+e25e09 098  230G  3866  Aa Ax Gl Kt Ky Lm Mg Mm Nn Pv Sw
 ```

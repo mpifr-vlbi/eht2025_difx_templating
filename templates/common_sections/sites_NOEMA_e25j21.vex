@@ -1,0 +1,8 @@
+def NOEMA;
+     site_name = NOEMA;
+     site_ID = Nn;
+     site_type = fixed;
+     site_velocity =  0.0 m/yr : 0.0 m/yr : 0.0 m/yr;
+     site_position_epoch = 0;
+     site_position = 4523996.2013 m : 468004.3701 m : 4460319.9139 m; * e25j21 pad W005
+enddef;

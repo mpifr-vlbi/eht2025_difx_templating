@@ -434,7 +434,7 @@ def NOEMA;
      site_type = fixed;
      site_velocity =  0.0 m/yr : 0.0 m/yr : 0.0 m/yr;
      site_position_epoch = 0;
-     ** TODO! just 1 antenna, which pad?
+     * Reference pad E003, also for 1-antenna scans after 098-0056
      site_position = 4523999.4416 m: 468067.5300 m: 4460310.069 m;
 enddef;
 *------------------------------------------------------------------------------

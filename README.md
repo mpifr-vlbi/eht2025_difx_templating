@@ -34,3 +34,9 @@ e25a06 095  230G  3864  Aa Ax Gl Kt Ky Lm Mg Mm Nn Pv Sw
 e25f08 097  345G  3865  Aa Ax Gl Mg Mm Nn Pv [Sw]
 e25e09 098  230G  3866  Aa Ax Gl Kt Ky Lm Mg Mm Nn Pv Sw
 ```
+
+## e25f08
+
+NOEMA phased with reference pad E003. From 097-2306 to 098-043 suffered from site power cuts. Remainder of track with 1 antenna only, still pad E003.
+
+

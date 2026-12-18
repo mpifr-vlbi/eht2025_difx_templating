@@ -90,7 +90,7 @@ def band6;
      ref $BBC = BBC_COMMON:Sz:Kt:Gl:Mg:Sw:Mm:Nn:Pv;
      ref $BBC = BBC_POLSWAP:Lm:Ax;
      ref $BBC = BBC_ALMA:Aa;
-     ref $FREQ = FREQ_COMMON:Sz:Kt:Lm:Mg:Sw:Mm:GL;
+     ref $FREQ = FREQ_COMMON:Sz:Kt:Lm:Mg:Sw:Mm:Gl;
      ref $FREQ = FREQ_DBBC3_AX:Ax;
      ref $FREQ = FREQ_DBBC3_PV:Pv;
      ref $FREQ = FREQ_AA:Aa;

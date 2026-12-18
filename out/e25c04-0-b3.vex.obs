@@ -1044,13 +1044,13 @@ scan 094-0346;
      start=2025y094d03h46m00s; mode=band6; source=3C279;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  180 sec:       0.000 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:       0.000 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:       0.000 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:       0.000 GB:   : &n    : 1;
 endscan;
 scan 094-0353;
      start=2025y094d03h53m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  900 sec:     184.615 GB:   : &n    : 1;
-     station=Pv:    0 sec:  900 sec:     184.615 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:     184.615 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:     184.615 GB:   : &cw   : 1;
 endscan;
 scan 094-0418;
@@ -1060,7 +1060,7 @@ scan 094-0418;
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d04h18m00s; mode=band6; source=3C279;
      station=Nn:    0 sec:  180 sec:    1107.689 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    1107.689 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    1107.689 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    1107.689 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:       0.000 GB:   : &ccw  : 1;
 endscan;
@@ -1069,7 +1069,7 @@ scan 094-0425;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d04h25m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  720 sec:    1292.304 GB:   : &n    : 1;
-     station=Pv:    0 sec:  720 sec:    1292.304 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  720 sec:    1292.304 GB:   : &n    : 1;
      station=Ax:    0 sec:  720 sec:    1292.304 GB:   : &cw   : 1;
      station=Aa:    0 sec:  720 sec:     184.615 GB:   : &n    : 1;
 endscan;
@@ -1078,7 +1078,7 @@ scan 094-0440;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d04h40m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  720 sec:    2030.764 GB:   : &n    : 1;
-     station=Pv:    0 sec:  720 sec:    2030.764 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  720 sec:    2030.764 GB:   : &n    : 1;
      station=Ax:    0 sec:  720 sec:    2030.764 GB:   : &cw   : 1;
      station=Aa:    0 sec:  720 sec:     923.075 GB:   : &n    : 1;
 endscan;
@@ -1086,7 +1086,7 @@ scan 094-0502;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d05h02m00s; mode=band6; source=3C279;
-     station=Pv:    0 sec:  180 sec:    2769.224 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    2769.224 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    2769.224 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:    1661.534 GB:   : &n    : 1;
 endscan;
@@ -1095,7 +1095,7 @@ scan 094-0509;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d05h09m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  840 sec:    2769.224 GB:   : &n    : 1;
-     station=Pv:    0 sec:  840 sec:    2953.839 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  840 sec:    2953.839 GB:   : &n    : 1;
      station=Ax:    0 sec:  840 sec:    2953.839 GB:   : &cw   : 1;
      station=Aa:    0 sec:  840 sec:    1846.149 GB:   : &n    : 1;
 endscan;
@@ -1105,7 +1105,7 @@ scan 094-0532;
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d05h32m00s; mode=band6; source=J1751+0939;
      station=Nn:    0 sec:  180 sec:    3630.760 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    3815.375 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    3815.375 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    3815.375 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:    2707.686 GB:   : &ccw  : 1;
 endscan;
@@ -1114,7 +1114,7 @@ scan 094-0538;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d05h38m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  900 sec:    3815.375 GB:   : &n    : 1;
-     station=Pv:    0 sec:  900 sec:    3999.990 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    3999.990 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    3999.990 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    2892.301 GB:   : &n    : 1;
 endscan;
@@ -1124,7 +1124,7 @@ scan 094-0601;
      start=2025y094d06h01m00s; mode=band6; source=J1924-2914;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  180 sec:    4738.450 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    4923.064 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    4923.064 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    4923.064 GB:   : &cw   : 1;
      station=Aa:    0 sec:  180 sec:    3815.375 GB:   : &n    : 1;
 endscan;
@@ -1133,7 +1133,7 @@ scan 094-0607;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d06h07m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  900 sec:    4923.064 GB:   : &n    : 1;
-     station=Pv:    0 sec:  900 sec:    5107.679 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    5107.679 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    5107.679 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    3999.990 GB:   : &n    : 1;
 endscan;
@@ -1143,7 +1143,7 @@ scan 094-0631;
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d06h31m00s; mode=band6; source=J1751+0939;
      station=Nn:    0 sec:  180 sec:    5846.139 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    6030.754 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    6030.754 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    6030.754 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:    4923.064 GB:   : &ccw  : 1;
 endscan;
@@ -1152,7 +1152,7 @@ scan 094-0637;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d06h37m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  900 sec:    6030.754 GB:   : &n    : 1;
-     station=Pv:    0 sec:  900 sec:    6215.369 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    6215.369 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    6215.369 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    5107.679 GB:   : &n    : 1;
 endscan;
@@ -1161,7 +1161,7 @@ scan 094-0700;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d07h00m00s; mode=band6; source=J1924-2914;
      station=Nn:    0 sec:  180 sec:    6953.829 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    7138.443 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    7138.443 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    7138.443 GB:   : &cw   : 1;
      station=Aa:    0 sec:  180 sec:    6030.754 GB:   : &n    : 1;
 endscan;
@@ -1170,7 +1170,7 @@ scan 094-0706;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d07h06m00s; mode=band6; source=SGRA;
      station=Nn:    0 sec:  900 sec:    7138.443 GB:   : &n    : 1;
-     station=Pv:    0 sec:  900 sec:    7323.058 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    7323.058 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    7323.058 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    6215.369 GB:   : &n    : 1;
      station=Lm:    0 sec:  900 sec:       0.000 GB:   : &n    : 1;
@@ -1180,7 +1180,7 @@ scan 094-0724;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d07h24m00s; mode=band6; source=J1751+0939;
      station=Nn:    0 sec:  180 sec:    8061.518 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    8246.133 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    8246.133 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    8246.133 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:    7138.443 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:     923.075 GB:   : &ccw  : 1;
@@ -1191,7 +1191,7 @@ scan 094-0736;
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d07h36m00s; mode=band6; source=J1924-2914;
      station=Nn:    0 sec:  180 sec:    8246.133 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:    8430.748 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:    8430.748 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:    8430.748 GB:   : &cw   : 1;
      station=Aa:    0 sec:  180 sec:    7323.058 GB:   : &n    : 1;
 endscan;
@@ -1199,7 +1199,7 @@ scan 094-0742;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d07h42m00s; mode=band6; source=SGRA;
-     station=Pv:    0 sec:  900 sec:    8615.363 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    8615.363 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    8615.363 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    7507.673 GB:   : &n    : 1;
      station=Lm:    0 sec:  900 sec:    1107.689 GB:   : &n    : 1;
@@ -1209,7 +1209,7 @@ scan 094-0800;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d08h00m00s; mode=band6; source=SGRA;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
-     station=Pv:    0 sec:  900 sec:    9538.438 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  900 sec:    9538.438 GB:   : &n    : 1;
      station=Ax:    0 sec:  900 sec:    9538.438 GB:   : &cw   : 1;
      station=Aa:    0 sec:  900 sec:    8430.747 GB:   : &n    : 1;
      station=Lm:    0 sec:  900 sec:    2030.764 GB:   : &n    : 1;
@@ -1219,7 +1219,7 @@ scan 094-0818;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d08h18m00s; mode=band6; source=J1751+0939;
      station=Nn:    0 sec:  180 sec:    8430.748 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   10461.512 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   10461.512 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   10461.512 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:    9353.821 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:    2953.839 GB:   : &n    : 1;
@@ -1230,7 +1230,7 @@ scan 094-0830;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d08h30m00s; mode=band6; source=J1924-2914;
-     station=Pv:    0 sec:  180 sec:   10646.127 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   10646.127 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   10646.127 GB:   : &cw   : 1;
      station=Aa:    0 sec:  180 sec:    9538.437 GB:   : &n    : 1;
 endscan;
@@ -1256,7 +1256,7 @@ scan 094-0916;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d09h16m00s; mode=band6; source=J1751+0939;
-     station=Pv:    0 sec:  180 sec:   10830.742 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   10830.742 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   12676.891 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   11569.200 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:    4984.603 GB:   : &n    : 1;
@@ -1278,7 +1278,7 @@ scan 094-0947;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
 * intent = "ALMA:SCHEDBLOCK_STARTER:sgra_230"
      start=2025y094d09h47m00s; mode=band6; source=J1924-2914;
-     station=Pv:    0 sec:  180 sec:   11015.357 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   11015.357 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   13784.580 GB:   : &cw   : 1;
      station=Aa:    0 sec:  180 sec:   12676.890 GB:   : &n    : 1;
      station=Lm:    0 sec:  180 sec:    6092.292 GB:   : &n    : 1;
@@ -1569,7 +1569,7 @@ scan 094-1554;
 * intent = "ALMA:SCHEDBLOCK_STARTER:3c120"
      start=2025y094d15h54m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  300 sec:    8615.363 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   11199.973 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   11199.973 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   28492.232 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   24861.475 GB:   : &ccw  : 1;
 endscan;
@@ -1578,7 +1578,7 @@ scan 094-1602;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d16h02m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:    8923.055 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   11507.664 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   11507.664 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   28799.924 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   25169.166 GB:   : &ccw  : 1;
      station=Gl:    0 sec:  300 sec:       0.000 GB:   : &ccw  : 1;
@@ -1588,7 +1588,7 @@ scan 094-1610;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d16h10m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:    9230.746 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   11815.355 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   11815.355 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   29107.615 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   25476.857 GB:   : &ccw  : 1;
      station=Gl:    0 sec:  300 sec:     307.692 GB:   : &ccw  : 1;
@@ -1598,7 +1598,7 @@ scan 094-1623;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d16h23m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  180 sec:    9538.438 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   12123.047 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   12123.047 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   29415.307 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   25784.549 GB:   : &ccw  : 1;
 endscan;
@@ -1607,7 +1607,7 @@ scan 094-1629;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d16h29m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:    9723.053 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   12307.662 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   12307.662 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   29599.922 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   25969.164 GB:   : &ccw  : 1;
      station=Gl:    0 sec:  300 sec:     615.383 GB:   : &ccw  : 1;
@@ -1621,7 +1621,7 @@ endscan;
 scan 094-1638;
      start=2025y094d16h38m00s; mode=band6; source=J0510+1800;
      station=Nn:    0 sec:  120 sec:   10030.744 GB:   : &n    : 1;
-     station=Pv:    0 sec:  120 sec:   12615.354 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  120 sec:   12615.354 GB:   : &n    : 1;
      station=Ax:    0 sec:  120 sec:   29907.613 GB:   : &n    : 1;
      station=Gl:    0 sec:  120 sec:     923.075 GB:   : &ccw  : 1;
 endscan;
@@ -1667,7 +1667,7 @@ scan 094-1648;
 * intent = "ALMA:SCHEDBLOCK_STARTER:3c120"
      start=2025y094d16h48m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  300 sec:   10153.820 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   12738.430 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   12738.430 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   30030.689 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   26399.932 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   21107.637 GB:   : &n    : 1;
@@ -1678,7 +1678,7 @@ scan 094-1656;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d16h56m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   10461.512 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   13046.121 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   13046.121 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   30338.381 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   26707.623 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   21415.328 GB:   : &ccw  : 1;
@@ -1689,7 +1689,7 @@ scan 094-1704;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d17h04m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   10769.203 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   13353.812 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   13353.812 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   30646.072 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   27015.314 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   21723.020 GB:   : &ccw  : 1;
@@ -1700,7 +1700,7 @@ scan 094-1717;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d17h17m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  180 sec:   11076.895 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   13661.504 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   13661.504 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   30953.764 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   27323.006 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   22030.711 GB:   : &n    : 1;
@@ -1712,7 +1712,7 @@ scan 094-1723;
      start=2025y094d17h23m00s; mode=band6; source=3C120;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  300 sec:   11261.510 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   13846.119 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   13846.119 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   31138.379 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   27507.621 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   22215.326 GB:   : &n    : 1;
@@ -1723,7 +1723,7 @@ scan 094-1732;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d17h32m00s; mode=band6; source=J0510+1800;
      station=Nn:    0 sec:  180 sec:   11569.201 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   14153.811 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   14153.811 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   31446.070 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   27815.312 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   22523.018 GB:   : &ccw  : 1;
@@ -1738,7 +1738,7 @@ endscan;
 scan 094-1739;
      start=2025y094d17h39m00s; mode=band6; source=3C84;
      station=Nn:    0 sec:  120 sec:   11753.816 GB:   : &n    : 1;
-     station=Pv:    0 sec:  120 sec:   14338.426 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  120 sec:   14338.426 GB:   : &n    : 1;
      station=Ax:    0 sec:  120 sec:   31630.686 GB:   : &n    : 1;
      station=Lm:    0 sec:  120 sec:   22707.633 GB:   : &ccw  : 1;
      station=Kt:    0 sec:  120 sec:   19815.332 GB:   : &ccw  : 1;
@@ -1779,7 +1779,7 @@ scan 094-1750;
 * intent = "ALMA:SCHEDBLOCK_STARTER:3c120"
      start=2025y094d17h50m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  300 sec:   11876.893 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   14461.502 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   14461.502 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   31753.762 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   28184.543 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   22830.709 GB:   : &n    : 1;
@@ -1792,7 +1792,7 @@ scan 094-1758;
      start=2025y094d17h58m00s; mode=band6; source=3C120;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  300 sec:   12184.584 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   14769.193 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   14769.193 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   32061.453 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   28492.234 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   23138.400 GB:   : &n    : 1;
@@ -1804,7 +1804,7 @@ scan 094-1806;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d18h06m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   12492.275 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   15076.885 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   15076.885 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   32369.145 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   28799.926 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   23446.092 GB:   : &n    : 1;
@@ -1816,7 +1816,7 @@ scan 094-1819;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d18h19m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  180 sec:   12799.967 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   15384.576 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   15384.576 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   32676.836 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   29107.617 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   23753.783 GB:   : &n    : 1;
@@ -1828,7 +1828,7 @@ scan 094-1825;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d18h25m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   12984.582 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   15569.191 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   15569.191 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   32861.449 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   29292.232 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   23938.398 GB:   : &n    : 1;
@@ -1840,7 +1840,7 @@ scan 094-1834;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d18h34m00s; mode=band6; source=J0510+1800;
      station=Nn:    0 sec:  180 sec:   13292.273 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   15876.883 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   15876.883 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   33169.141 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   29599.924 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   24246.090 GB:   : &ccw  : 1;
@@ -1856,7 +1856,7 @@ endscan;
 scan 094-1841;
      start=2025y094d18h41m00s; mode=band6; source=3C84;
      station=Nn:    0 sec:  120 sec:   13476.889 GB:   : &n    : 1;
-     station=Pv:    0 sec:  120 sec:   16061.498 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  120 sec:   16061.498 GB:   : &n    : 1;
      station=Ax:    0 sec:  120 sec:   33353.754 GB:   : &n    : 1;
      station=Lm:    0 sec:  120 sec:   24430.705 GB:   : &ccw  : 1;
      station=Kt:    0 sec:  120 sec:   21538.404 GB:   : &ccw  : 1;
@@ -1898,7 +1898,7 @@ scan 094-1852;
 * intent = "ALMA:SCHEDBLOCK_STARTER:3c120"
      start=2025y094d18h52m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  300 sec:   13599.965 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   16184.574 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   16184.574 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   33476.832 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   29969.154 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   24553.781 GB:   : &n    : 1;
@@ -1910,7 +1910,7 @@ scan 094-1900;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d19h00m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   13907.656 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   16492.266 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   16492.266 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   33784.523 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   30276.846 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   24861.473 GB:   : &n    : 1;
@@ -1922,7 +1922,7 @@ scan 094-1908;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d19h08m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   14215.348 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   16799.957 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   16799.957 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   34092.215 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   30584.537 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   25169.164 GB:   : &n    : 1;
@@ -1934,7 +1934,7 @@ scan 094-1921;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d19h21m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  180 sec:   14523.039 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   17107.648 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   17107.648 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   34399.906 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   30892.229 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   25476.855 GB:   : &n    : 1;
@@ -1947,7 +1947,7 @@ scan 094-1927;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d19h27m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   14707.654 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   17292.264 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   17292.264 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   34584.520 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   31076.844 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  300 sec:   25661.471 GB:   : &n    : 1;
@@ -1961,7 +1961,7 @@ scan 094-1936;
      start=2025y094d19h36m00s; mode=band6; source=J0510+1800;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  180 sec:   15015.346 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   17599.955 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   17599.955 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   34892.211 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   31384.535 GB:   : &ccw  : 1;
      station=Lm:    0 sec:  180 sec:   25969.162 GB:   : &ccw  : 1;
@@ -1978,7 +1978,7 @@ endscan;
 scan 094-1943;
      start=2025y094d19h43m00s; mode=band6; source=3C84;
      station=Nn:    0 sec:  120 sec:   15199.961 GB:   : &n    : 1;
-     station=Pv:    0 sec:  120 sec:   17784.570 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  120 sec:   17784.570 GB:   : &n    : 1;
      station=Ax:    0 sec:  120 sec:   35076.824 GB:   : &n    : 1;
      station=Lm:    0 sec:  120 sec:   26153.777 GB:   : &ccw  : 1;
      station=Kt:    0 sec:  120 sec:   23261.477 GB:   : &ccw  : 1;
@@ -2026,7 +2026,7 @@ scan 094-1954;
 * intent = "ALMA:SCHEDBLOCK_STARTER:3c120"
      start=2025y094d19h54m00s; mode=band6; source=J0423-0120;
      station=Nn:    0 sec:  300 sec:   15323.037 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   17907.646 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   17907.646 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   35199.902 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   31753.766 GB:   : &cw   : 1;
      station=Lm:    0 sec:  300 sec:   26276.854 GB:   : &n    : 1;
@@ -2040,7 +2040,7 @@ scan 094-2002;
      start=2025y094d20h02m00s; mode=band6; source=3C120;
 *              :data_good:data_stop:goto_foot: pass:  wrap :driv:tape at
      station=Nn:    0 sec:  300 sec:   15630.729 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   18215.338 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   18215.338 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   35507.594 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   32061.457 GB:   : &cw   : 1;
      station=Lm:    0 sec:  300 sec:   26584.545 GB:   : &n    : 1;
@@ -2053,7 +2053,7 @@ scan 094-2010;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d20h10m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   15938.420 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   18523.029 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   18523.029 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   35815.285 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   32369.148 GB:   : &cw   : 1;
      station=Lm:    0 sec:  300 sec:   26892.236 GB:   : &n    : 1;
@@ -2065,7 +2065,7 @@ scan 094-2023;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d20h23m00s; mode=band6; source=J0423-0120;
-     station=Pv:    0 sec:  180 sec:   18830.721 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   18830.721 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   36122.977 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   32676.840 GB:   : &n    : 1;
      station=Lm:    0 sec:  180 sec:   27199.928 GB:   : &n    : 1;
@@ -2078,7 +2078,7 @@ scan 094-2029;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d20h29m00s; mode=band6; source=3C120;
      station=Nn:    0 sec:  300 sec:   16246.111 GB:   : &n    : 1;
-     station=Pv:    0 sec:  300 sec:   19015.336 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   19015.336 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   36307.590 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   32861.453 GB:   : &n    : 1;
      station=Lm:    0 sec:  300 sec:   27384.543 GB:   : &n    : 1;
@@ -2091,7 +2091,7 @@ scan 094-2038;
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d20h38m00s; mode=band6; source=J0510+1800;
      station=Nn:    0 sec:  180 sec:   16553.803 GB:   : &n    : 1;
-     station=Pv:    0 sec:  180 sec:   19323.027 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  180 sec:   19323.027 GB:   : &n    : 1;
      station=Ax:    0 sec:  180 sec:   36615.281 GB:   : &n    : 1;
      station=Aa:    0 sec:  180 sec:   33169.145 GB:   : &cw   : 1;
      station=Lm:    0 sec:  180 sec:   27692.234 GB:   : &ccw  : 1;
@@ -2108,7 +2108,7 @@ endscan;
 scan 094-2045;
      start=2025y094d20h45m00s; mode=band6; source=3C84;
      station=Nn:    0 sec:  120 sec:   16738.418 GB:   : &n    : 1;
-     station=Pv:    0 sec:  120 sec:   19507.643 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  120 sec:   19507.643 GB:   : &n    : 1;
      station=Ax:    0 sec:  120 sec:   36799.895 GB:   : &n    : 1;
      station=Lm:    0 sec:  120 sec:   27876.850 GB:   : &ccw  : 1;
      station=Kt:    0 sec:  120 sec:   24984.549 GB:   : &ccw  : 1;
@@ -2135,7 +2135,7 @@ scan 094-2104;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d21h04m00s; mode=band6; source=3C120;
-     station=Pv:    0 sec:  300 sec:   19630.719 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   19630.719 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   37230.664 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   33846.062 GB:   : &n    : 1;
      station=Lm:    0 sec:  300 sec:   28307.617 GB:   : &n    : 1;
@@ -2149,7 +2149,7 @@ scan 094-2112;
 * intent = "apsmode = fast-abs"
 * intent = "ALMA:AUTOPHASE_DETERMINE"
      start=2025y094d21h12m00s; mode=band6; source=3C120;
-     station=Pv:    0 sec:  300 sec:   19938.410 GB:   : &n    : 1;
+     *station=Pv:   0 sec:  300 sec:   19938.410 GB:   : &n    : 1;
      station=Ax:    0 sec:  300 sec:   37538.355 GB:   : &n    : 1;
      station=Aa:    0 sec:  300 sec:   34153.754 GB:   : &n    : 1;
      station=Lm:    0 sec:  300 sec:   28615.309 GB:   : &n    : 1;
